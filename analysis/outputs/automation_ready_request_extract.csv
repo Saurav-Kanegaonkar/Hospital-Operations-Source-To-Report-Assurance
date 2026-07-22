@@ -1,0 +1,79 @@
+request_id,opened_date,stakeholder_group,domain,priority,status,days_to_close,automation_candidate,requested_output
+REQ-0001,2026-04-26,Operations,automation extract,P3,closed,9.0,True,SQL extract
+REQ-0004,2026-01-13,Quality,utilization,P1,closed,2.0,True,variance brief
+REQ-0007,2026-04-30,Quality,utilization,P2,closed,5.0,True,scorecard
+REQ-0008,2026-02-24,Finance,automation extract,P3,closed,12.0,True,scorecard
+REQ-0011,2026-04-12,Revenue Cycle,automation extract,P3,closed,10.0,True,Excel pivot
+REQ-0012,2026-03-31,IT/Data,report defect,P2,open,,True,definition change
+REQ-0015,2026-03-30,Quality,utilization,P3,closed,14.0,True,SQL extract
+REQ-0018,2026-02-26,Finance,report defect,P3,in_review,,True,scorecard
+REQ-0019,2026-02-23,Nursing Leadership,productivity,P2,closed,6.0,True,variance brief
+REQ-0022,2026-03-13,Operations,source reconciliation,P3,in_review,,True,variance brief
+REQ-0027,2026-02-27,Finance,productivity,P3,closed,5.0,True,variance brief
+REQ-0028,2026-03-05,IT/Data,source reconciliation,P1,closed,1.0,True,variance brief
+REQ-0029,2026-01-06,IT/Data,productivity,P2,closed,4.0,True,Excel pivot
+REQ-0032,2026-02-10,Operations,report defect,P2,closed,9.0,True,variance brief
+REQ-0033,2026-03-29,Finance,source reconciliation,P3,closed,8.0,True,scorecard
+REQ-0036,2026-01-14,Finance,automation extract,P3,closed,7.0,True,variance brief
+REQ-0042,2026-01-21,Executive Team,source reconciliation,P1,closed,1.0,True,scorecard
+REQ-0043,2026-02-01,IT/Data,automation extract,P1,closed,4.0,True,SQL extract
+REQ-0047,2026-01-16,IT/Data,utilization,P3,in_review,,True,Excel pivot
+REQ-0055,2026-04-02,Finance,productivity,P3,closed,5.0,True,variance brief
+REQ-0057,2026-01-13,Revenue Cycle,source reconciliation,P2,closed,4.0,True,scorecard
+REQ-0058,2026-02-10,Operations,utilization,P2,in_review,,True,variance brief
+REQ-0061,2026-02-25,Operations,productivity,P3,in_review,,True,definition change
+REQ-0064,2026-04-29,Executive Team,automation extract,P2,closed,3.0,True,SQL extract
+REQ-0065,2026-01-03,Revenue Cycle,source reconciliation,P1,closed,2.0,True,definition change
+REQ-0072,2026-02-26,Operations,automation extract,P1,closed,5.0,True,variance brief
+REQ-0076,2026-03-30,Operations,forecast variance,P2,closed,5.0,True,variance brief
+REQ-0078,2026-01-20,Revenue Cycle,utilization,P3,closed,6.0,True,scorecard
+REQ-0083,2026-03-14,Finance,forecast variance,P2,closed,5.0,True,variance brief
+REQ-0091,2026-03-24,Executive Team,report defect,P2,closed,8.0,True,Excel pivot
+REQ-0093,2026-03-17,Quality,automation extract,P2,open,,True,variance brief
+REQ-0096,2026-03-19,IT/Data,productivity,P2,closed,3.0,True,definition change
+REQ-0097,2026-01-13,Finance,forecast variance,P2,closed,6.0,True,definition change
+REQ-0101,2026-01-14,Revenue Cycle,forecast variance,P2,closed,4.0,True,definition change
+REQ-0103,2026-03-02,Quality,forecast variance,P3,closed,11.0,True,Excel pivot
+REQ-0112,2026-04-15,Executive Team,report defect,P2,closed,4.0,True,SQL extract
+REQ-0113,2026-01-18,Nursing Leadership,report defect,P2,closed,4.0,True,Excel pivot
+REQ-0117,2026-01-28,Executive Team,report defect,P1,closed,1.0,True,definition change
+REQ-0118,2026-04-28,Nursing Leadership,source reconciliation,P3,open,,True,SQL extract
+REQ-0119,2026-03-07,Nursing Leadership,report defect,P3,closed,11.0,True,SQL extract
+REQ-0122,2026-02-11,Finance,automation extract,P3,closed,9.0,True,Excel pivot
+REQ-0126,2026-04-29,Executive Team,source reconciliation,P1,closed,2.0,True,Excel pivot
+REQ-0129,2026-03-08,Quality,productivity,P1,closed,4.0,True,SQL extract
+REQ-0133,2026-03-22,IT/Data,automation extract,P2,closed,5.0,True,Excel pivot
+REQ-0135,2026-03-10,Finance,forecast variance,P2,in_review,,True,SQL extract
+REQ-0136,2026-04-18,Nursing Leadership,utilization,P2,closed,2.0,True,definition change
+REQ-0142,2026-02-08,Quality,report defect,P2,closed,6.0,True,variance brief
+REQ-0143,2026-04-15,Quality,productivity,P2,closed,4.0,True,SQL extract
+REQ-0145,2026-04-30,Nursing Leadership,report defect,P3,closed,11.0,True,SQL extract
+REQ-0147,2026-02-25,Finance,report defect,P3,closed,10.0,True,SQL extract
+REQ-0149,2026-04-22,IT/Data,forecast variance,P3,closed,9.0,True,scorecard
+REQ-0150,2026-01-13,Operations,utilization,P2,in_review,,True,scorecard
+REQ-0155,2026-03-19,IT/Data,forecast variance,P3,closed,8.0,True,scorecard
+REQ-0162,2026-01-20,Executive Team,report defect,P1,closed,1.0,True,Excel pivot
+REQ-0167,2026-02-15,Finance,utilization,P3,closed,6.0,True,scorecard
+REQ-0168,2026-04-29,Operations,source reconciliation,P2,closed,9.0,True,Excel pivot
+REQ-0170,2026-04-06,Operations,report defect,P3,closed,9.0,True,variance brief
+REQ-0171,2026-03-09,Finance,source reconciliation,P3,closed,9.0,True,scorecard
+REQ-0172,2026-04-18,Operations,forecast variance,P3,closed,9.0,True,definition change
+REQ-0174,2026-04-02,Nursing Leadership,automation extract,P2,closed,4.0,True,variance brief
+REQ-0176,2026-03-12,Nursing Leadership,forecast variance,P1,closed,4.0,True,definition change
+REQ-0180,2026-04-21,Operations,forecast variance,P3,closed,11.0,True,SQL extract
+REQ-0181,2026-03-06,Operations,source reconciliation,P3,closed,8.0,True,scorecard
+REQ-0183,2026-02-24,Revenue Cycle,report defect,P2,closed,7.0,True,SQL extract
+REQ-0184,2026-03-13,IT/Data,forecast variance,P2,open,,True,SQL extract
+REQ-0185,2026-02-15,Revenue Cycle,report defect,P2,closed,7.0,True,scorecard
+REQ-0186,2026-03-22,Quality,utilization,P2,closed,4.0,True,definition change
+REQ-0188,2026-03-16,Finance,source reconciliation,P2,closed,7.0,True,Excel pivot
+REQ-0189,2026-04-12,Finance,automation extract,P3,closed,10.0,True,SQL extract
+REQ-0191,2026-04-12,IT/Data,source reconciliation,P3,in_review,,True,definition change
+REQ-0192,2026-04-09,Quality,source reconciliation,P2,in_review,,True,variance brief
+REQ-0194,2026-04-01,Nursing Leadership,automation extract,P3,in_review,,True,definition change
+REQ-0198,2026-01-08,IT/Data,utilization,P2,in_review,,True,definition change
+REQ-0200,2026-03-29,Operations,source reconciliation,P2,closed,4.0,True,variance brief
+REQ-0205,2026-04-19,Executive Team,report defect,P3,closed,5.0,True,Excel pivot
+REQ-0209,2026-04-19,Finance,productivity,P1,closed,4.0,True,scorecard
+REQ-0211,2026-01-21,Operations,source reconciliation,P1,closed,3.0,True,variance brief
+REQ-0217,2026-02-25,Executive Team,forecast variance,P3,closed,10.0,True,scorecard

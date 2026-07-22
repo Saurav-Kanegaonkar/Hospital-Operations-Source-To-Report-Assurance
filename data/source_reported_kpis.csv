@@ -1,0 +1,253 @@
+report_month,department_id,department_name,metric_name,reported_value,source_report,refresh_status,report_generated_at,definition_version
+2026-01,ACCESS,Patient Access,encounters,5746.6144,monthly_executive_scorecard,on_time,2026-01-05T07:32:00,v2026.1
+2026-01,ACCESS,Patient Access,net_revenue,326730.9603,monthly_executive_scorecard,late,2026-01-05T07:45:00,v2026.1
+2026-01,ACCESS,Patient Access,total_expense,240688.0864,monthly_executive_scorecard,on_time,2026-01-05T07:52:00,v2026.1
+2026-01,ACCESS,Patient Access,operating_margin_pct,0.2511,monthly_executive_scorecard,partial,2026-01-05T07:32:00,v2025.4
+2026-01,ACCESS,Patient Access,productive_hours_per_encounter,0.3483,monthly_executive_scorecard,on_time,2026-01-05T07:17:00,v2026.1
+2026-01,CASE,Case Management,encounters,2165.967,monthly_executive_scorecard,on_time,2026-01-05T07:46:00,v2026.1
+2026-01,CASE,Case Management,net_revenue,219637.0299,monthly_executive_scorecard,on_time,2026-01-05T07:13:00,v2026.1
+2026-01,CASE,Case Management,total_expense,236465.0435,monthly_executive_scorecard,on_time,2026-01-05T07:29:00,v2026.1
+2026-01,CASE,Case Management,operating_margin_pct,-0.09,monthly_executive_scorecard,on_time,2026-01-05T07:47:00,v2026.1
+2026-01,CASE,Case Management,productive_hours_per_encounter,1.2942,monthly_executive_scorecard,on_time,2026-01-05T07:42:00,v2026.1
+2026-01,ED,Emergency Department,encounters,5224.3176,monthly_executive_scorecard,on_time,2026-01-05T07:25:00,v2025.4
+2026-01,ED,Emergency Department,net_revenue,2482036.5975,monthly_executive_scorecard,on_time,2026-01-05T07:22:00,v2026.1
+2026-01,ED,Emergency Department,total_expense,899119.0896,monthly_executive_scorecard,late,2026-01-05T07:29:00,v2026.1
+2026-01,ED,Emergency Department,operating_margin_pct,0.638,monthly_executive_scorecard,on_time,2026-01-05T07:39:00,v2026.1
+2026-01,ED,Emergency Department,productive_hours_per_encounter,1.1617,monthly_executive_scorecard,on_time,2026-01-05T07:28:00,v2025.4
+2026-01,ED,Emergency Department,average_wait_minutes,35.2624,monthly_executive_scorecard,on_time,2026-01-05T07:22:00,v2026.1
+2026-01,EVS,Environmental Services,encounters,3879.9924,monthly_executive_scorecard,on_time,2026-01-05T07:11:00,v2026.1
+2026-01,EVS,Environmental Services,net_revenue,0.0,monthly_executive_scorecard,on_time,2026-01-05T07:25:00,v2026.1
+2026-01,EVS,Environmental Services,total_expense,136385.5605,monthly_executive_scorecard,on_time,2026-01-05T07:28:00,v2026.1
+2026-01,EVS,Environmental Services,productive_hours_per_encounter,0.4278,monthly_executive_scorecard,on_time,2026-01-05T07:42:00,v2026.1
+2026-01,ICU,Intensive Care,encounters,730.2936,monthly_executive_scorecard,on_time,2026-01-05T07:28:00,v2026.1
+2026-01,ICU,Intensive Care,net_revenue,3005559.8241,monthly_executive_scorecard,on_time,2026-01-05T07:52:00,v2026.1
+2026-01,ICU,Intensive Care,total_expense,1213472.2933,monthly_executive_scorecard,on_time,2026-01-05T07:26:00,v2026.1
+2026-01,ICU,Intensive Care,operating_margin_pct,0.653,monthly_executive_scorecard,on_time,2026-01-05T07:43:00,v2026.1
+2026-01,ICU,Intensive Care,productive_hours_per_encounter,11.6503,monthly_executive_scorecard,on_time,2026-01-05T07:19:00,v2025.4
+2026-01,ICU,Intensive Care,avg_length_of_stay_hours,5.6821,monthly_executive_scorecard,on_time,2026-01-05T07:48:00,v2025.4
+2026-01,IMG,Imaging,encounters,3595.3561,monthly_executive_scorecard,on_time,2026-01-05T07:26:00,v2026.1
+2026-01,IMG,Imaging,net_revenue,2125480.2877,monthly_executive_scorecard,on_time,2026-01-05T07:14:00,v2025.4
+2026-01,IMG,Imaging,total_expense,486572.6613,monthly_executive_scorecard,on_time,2026-01-05T07:13:00,v2025.4
+2026-01,IMG,Imaging,operating_margin_pct,0.7404,monthly_executive_scorecard,on_time,2026-01-05T07:24:00,v2026.1
+2026-01,IMG,Imaging,productive_hours_per_encounter,0.7217,monthly_executive_scorecard,on_time,2026-01-05T07:45:00,v2026.1
+2026-01,LAB,Laboratory,encounters,13977.2706,monthly_executive_scorecard,on_time,2026-01-05T07:21:00,v2026.1
+2026-01,LAB,Laboratory,net_revenue,1110584.7825,monthly_executive_scorecard,on_time,2026-01-05T07:50:00,v2026.1
+2026-01,LAB,Laboratory,total_expense,609858.1918,monthly_executive_scorecard,on_time,2026-01-05T07:15:00,v2026.1
+2026-01,LAB,Laboratory,operating_margin_pct,0.4582,monthly_executive_scorecard,on_time,2026-01-05T07:41:00,v2025.4
+2026-01,LAB,Laboratory,productive_hours_per_encounter,0.1406,monthly_executive_scorecard,on_time,2026-01-05T07:34:00,v2026.1
+2026-01,MS,Medical Surgical,encounters,2933.9226,monthly_executive_scorecard,on_time,2026-01-05T07:18:00,v2026.1
+2026-01,MS,Medical Surgical,net_revenue,4265621.6565,monthly_executive_scorecard,on_time,2026-01-05T07:55:00,v2026.1
+2026-01,MS,Medical Surgical,total_expense,1437577.3875,monthly_executive_scorecard,on_time,2026-01-05T07:18:00,v2026.1
+2026-01,MS,Medical Surgical,operating_margin_pct,0.65,monthly_executive_scorecard,late,2026-01-05T07:55:00,v2026.1
+2026-01,MS,Medical Surgical,productive_hours_per_encounter,4.5766,monthly_executive_scorecard,on_time,2026-01-05T07:46:00,v2025.4
+2026-01,MS,Medical Surgical,avg_length_of_stay_hours,3.9261,monthly_executive_scorecard,on_time,2026-01-05T07:55:00,v2025.4
+2026-01,PHARM,Pharmacy,encounters,8708.6665,monthly_executive_scorecard,on_time,2026-01-05T07:14:00,v2025.4
+2026-01,PHARM,Pharmacy,net_revenue,1105019.1768,monthly_executive_scorecard,on_time,2026-01-05T07:32:00,v2026.1
+2026-01,PHARM,Pharmacy,total_expense,469950.5603,monthly_executive_scorecard,on_time,2026-01-05T07:22:00,v2025.4
+2026-01,PHARM,Pharmacy,operating_margin_pct,0.5969,monthly_executive_scorecard,on_time,2026-01-05T07:34:00,v2026.1
+2026-01,PHARM,Pharmacy,productive_hours_per_encounter,0.2156,monthly_executive_scorecard,on_time,2026-01-05T07:43:00,v2026.1
+2026-01,RESP,Respiratory Therapy,encounters,2372.6538,monthly_executive_scorecard,on_time,2026-01-05T07:20:00,v2025.4
+2026-01,RESP,Respiratory Therapy,net_revenue,750578.428,monthly_executive_scorecard,on_time,2026-01-05T07:47:00,v2026.1
+2026-01,RESP,Respiratory Therapy,total_expense,284626.2094,monthly_executive_scorecard,on_time,2026-01-05T07:20:00,v2026.1
+2026-01,RESP,Respiratory Therapy,operating_margin_pct,0.6623,monthly_executive_scorecard,on_time,2026-01-05T07:24:00,v2026.1
+2026-01,RESP,Respiratory Therapy,productive_hours_per_encounter,0.9393,monthly_executive_scorecard,on_time,2026-01-05T07:18:00,v2026.1
+2026-01,SURG,Surgery,encounters,1355.0012,monthly_executive_scorecard,on_time,2026-01-05T07:21:00,v2026.1
+2026-01,SURG,Surgery,net_revenue,8903576.5167,monthly_executive_scorecard,on_time,2026-01-05T07:26:00,v2026.1
+2026-01,SURG,Surgery,total_expense,1153092.4775,monthly_executive_scorecard,on_time,2026-01-05T07:56:00,v2026.1
+2026-01,SURG,Surgery,operating_margin_pct,0.8626,monthly_executive_scorecard,on_time,2026-01-05T07:50:00,v2026.1
+2026-01,SURG,Surgery,productive_hours_per_encounter,2.5594,monthly_executive_scorecard,on_time,2026-01-05T07:36:00,v2026.1
+2026-01,TEL,Telemetry,encounters,1828.0561,monthly_executive_scorecard,on_time,2026-01-05T07:28:00,v2026.1
+2026-01,TEL,Telemetry,net_revenue,3811705.9914,monthly_executive_scorecard,on_time,2026-01-05T07:36:00,v2025.4
+2026-01,TEL,Telemetry,total_expense,1153728.1983,monthly_executive_scorecard,on_time,2026-01-05T07:36:00,v2026.1
+2026-01,TEL,Telemetry,operating_margin_pct,0.7019,monthly_executive_scorecard,on_time,2026-01-05T07:16:00,v2026.1
+2026-01,TEL,Telemetry,productive_hours_per_encounter,5.5822,monthly_executive_scorecard,on_time,2026-01-05T07:42:00,v2026.1
+2026-01,TEL,Telemetry,avg_length_of_stay_hours,3.4629,monthly_executive_scorecard,on_time,2026-01-05T07:41:00,v2025.4
+2026-02,ACCESS,Patient Access,encounters,5338.131,monthly_executive_scorecard,late,2026-02-05T07:54:00,v2026.1
+2026-02,ACCESS,Patient Access,net_revenue,331110.2732,monthly_executive_scorecard,on_time,2026-02-05T07:34:00,v2026.1
+2026-02,ACCESS,Patient Access,total_expense,239120.0234,monthly_executive_scorecard,partial,2026-02-05T07:54:00,v2026.1
+2026-02,ACCESS,Patient Access,operating_margin_pct,0.2353,monthly_executive_scorecard,on_time,2026-02-05T07:17:00,v2026.1
+2026-02,ACCESS,Patient Access,productive_hours_per_encounter,0.3707,monthly_executive_scorecard,on_time,2026-02-05T07:50:00,v2026.1
+2026-02,CASE,Case Management,encounters,1941.4444,monthly_executive_scorecard,on_time,2026-02-05T07:41:00,v2026.1
+2026-02,CASE,Case Management,net_revenue,193808.6949,monthly_executive_scorecard,on_time,2026-02-05T07:54:00,v2026.1
+2026-02,CASE,Case Management,total_expense,215273.327,monthly_executive_scorecard,late,2026-02-05T07:54:00,v2026.1
+2026-02,CASE,Case Management,operating_margin_pct,-0.0929,monthly_executive_scorecard,on_time,2026-02-05T07:48:00,v2026.1
+2026-02,CASE,Case Management,productive_hours_per_encounter,1.3455,monthly_executive_scorecard,on_time,2026-02-05T07:10:00,v2026.1
+2026-02,ED,Emergency Department,encounters,4422.0573,monthly_executive_scorecard,late,2026-02-05T07:11:00,v2026.1
+2026-02,ED,Emergency Department,net_revenue,2290284.3572,monthly_executive_scorecard,on_time,2026-02-05T07:52:00,v2026.1
+2026-02,ED,Emergency Department,total_expense,755813.3635,monthly_executive_scorecard,partial,2026-02-05T07:56:00,v2026.1
+2026-02,ED,Emergency Department,operating_margin_pct,0.6233,monthly_executive_scorecard,on_time,2026-02-05T07:15:00,v2025.4
+2026-02,ED,Emergency Department,productive_hours_per_encounter,1.1302,monthly_executive_scorecard,on_time,2026-02-05T07:24:00,v2026.1
+2026-02,ED,Emergency Department,average_wait_minutes,37.423,monthly_executive_scorecard,on_time,2026-02-05T07:48:00,v2026.1
+2026-02,EVS,Environmental Services,encounters,3498.5607,monthly_executive_scorecard,on_time,2026-02-05T07:56:00,v2026.1
+2026-02,EVS,Environmental Services,net_revenue,0.0,monthly_executive_scorecard,on_time,2026-02-05T07:33:00,v2026.1
+2026-02,EVS,Environmental Services,total_expense,124008.5471,monthly_executive_scorecard,on_time,2026-02-05T07:50:00,v2026.1
+2026-02,EVS,Environmental Services,productive_hours_per_encounter,0.4299,monthly_executive_scorecard,on_time,2026-02-05T07:25:00,v2026.1
+2026-02,ICU,Intensive Care,encounters,638.939,monthly_executive_scorecard,on_time,2026-02-05T07:49:00,v2026.1
+2026-02,ICU,Intensive Care,net_revenue,2712880.9689,monthly_executive_scorecard,on_time,2026-02-05T07:12:00,v2026.1
+2026-02,ICU,Intensive Care,total_expense,978206.251,monthly_executive_scorecard,on_time,2026-02-05T07:52:00,v2026.1
+2026-02,ICU,Intensive Care,operating_margin_pct,0.6583,monthly_executive_scorecard,on_time,2026-02-05T07:42:00,v2026.1
+2026-02,ICU,Intensive Care,productive_hours_per_encounter,11.2543,monthly_executive_scorecard,on_time,2026-02-05T07:45:00,v2026.1
+2026-02,ICU,Intensive Care,avg_length_of_stay_hours,5.9443,monthly_executive_scorecard,on_time,2026-02-05T07:45:00,v2026.1
+2026-02,IMG,Imaging,encounters,3358.8076,monthly_executive_scorecard,on_time,2026-02-05T07:10:00,v2026.1
+2026-02,IMG,Imaging,net_revenue,2038723.7095,monthly_executive_scorecard,on_time,2026-02-05T07:28:00,v2026.1
+2026-02,IMG,Imaging,total_expense,456057.0029,monthly_executive_scorecard,on_time,2026-02-05T07:20:00,v2026.1
+2026-02,IMG,Imaging,operating_margin_pct,0.7627,monthly_executive_scorecard,on_time,2026-02-05T07:18:00,v2026.1
+2026-02,IMG,Imaging,productive_hours_per_encounter,0.7036,monthly_executive_scorecard,on_time,2026-02-05T07:18:00,v2026.1
+2026-02,LAB,Laboratory,encounters,12276.4227,monthly_executive_scorecard,on_time,2026-02-05T07:47:00,v2025.4
+2026-02,LAB,Laboratory,net_revenue,968589.6404,monthly_executive_scorecard,on_time,2026-02-05T07:35:00,v2025.4
+2026-02,LAB,Laboratory,total_expense,470185.5426,monthly_executive_scorecard,on_time,2026-02-05T07:55:00,v2026.1
+2026-02,LAB,Laboratory,operating_margin_pct,0.5199,monthly_executive_scorecard,on_time,2026-02-05T07:56:00,v2026.1
+2026-02,LAB,Laboratory,productive_hours_per_encounter,0.1416,monthly_executive_scorecard,on_time,2026-02-05T07:17:00,v2025.4
+2026-02,MS,Medical Surgical,encounters,2654.4059,monthly_executive_scorecard,on_time,2026-02-05T07:42:00,v2026.1
+2026-02,MS,Medical Surgical,net_revenue,3769047.3778,monthly_executive_scorecard,on_time,2026-02-05T07:43:00,v2026.1
+2026-02,MS,Medical Surgical,total_expense,1376656.49,monthly_executive_scorecard,on_time,2026-02-05T07:15:00,v2026.1
+2026-02,MS,Medical Surgical,operating_margin_pct,0.6768,monthly_executive_scorecard,on_time,2026-02-05T07:27:00,v2026.1
+2026-02,MS,Medical Surgical,productive_hours_per_encounter,4.5607,monthly_executive_scorecard,partial,2026-02-05T07:53:00,v2026.1
+2026-02,MS,Medical Surgical,avg_length_of_stay_hours,4.0628,monthly_executive_scorecard,on_time,2026-02-05T07:23:00,v2026.1
+2026-02,PHARM,Pharmacy,encounters,7552.9879,monthly_executive_scorecard,on_time,2026-02-05T07:20:00,v2026.1
+2026-02,PHARM,Pharmacy,net_revenue,964835.5798,monthly_executive_scorecard,on_time,2026-02-05T07:33:00,v2026.1
+2026-02,PHARM,Pharmacy,total_expense,384340.0477,monthly_executive_scorecard,on_time,2026-02-05T07:49:00,v2026.1
+2026-02,PHARM,Pharmacy,operating_margin_pct,0.6014,monthly_executive_scorecard,on_time,2026-02-05T07:17:00,v2026.1
+2026-02,PHARM,Pharmacy,productive_hours_per_encounter,0.2161,monthly_executive_scorecard,on_time,2026-02-05T07:20:00,v2026.1
+2026-02,RESP,Respiratory Therapy,encounters,2180.3906,monthly_executive_scorecard,on_time,2026-02-05T07:26:00,v2026.1
+2026-02,RESP,Respiratory Therapy,net_revenue,733752.8084,monthly_executive_scorecard,on_time,2026-02-05T07:39:00,v2026.1
+2026-02,RESP,Respiratory Therapy,total_expense,263695.3429,monthly_executive_scorecard,on_time,2026-02-05T07:11:00,v2026.1
+2026-02,RESP,Respiratory Therapy,operating_margin_pct,0.614,monthly_executive_scorecard,on_time,2026-02-05T07:43:00,v2025.4
+2026-02,RESP,Respiratory Therapy,productive_hours_per_encounter,0.9678,monthly_executive_scorecard,on_time,2026-02-05T07:24:00,v2026.1
+2026-02,SURG,Surgery,encounters,1180.7719,monthly_executive_scorecard,on_time,2026-02-05T07:26:00,v2026.1
+2026-02,SURG,Surgery,net_revenue,7548256.7705,monthly_executive_scorecard,late,2026-02-05T07:23:00,v2026.1
+2026-02,SURG,Surgery,total_expense,1146588.2581,monthly_executive_scorecard,on_time,2026-02-05T07:39:00,v2026.1
+2026-02,SURG,Surgery,operating_margin_pct,0.9029,monthly_executive_scorecard,on_time,2026-02-05T07:58:00,v2026.1
+2026-02,SURG,Surgery,productive_hours_per_encounter,2.6405,monthly_executive_scorecard,on_time,2026-02-05T07:34:00,v2026.1
+2026-02,TEL,Telemetry,encounters,1689.5446,monthly_executive_scorecard,on_time,2026-02-05T07:23:00,v2026.1
+2026-02,TEL,Telemetry,net_revenue,3360818.8658,monthly_executive_scorecard,on_time,2026-02-05T07:44:00,v2026.1
+2026-02,TEL,Telemetry,total_expense,1085383.8143,monthly_executive_scorecard,on_time,2026-02-05T07:25:00,v2026.1
+2026-02,TEL,Telemetry,operating_margin_pct,0.6923,monthly_executive_scorecard,on_time,2026-02-05T07:20:00,v2026.1
+2026-02,TEL,Telemetry,productive_hours_per_encounter,5.2363,monthly_executive_scorecard,on_time,2026-02-05T07:22:00,v2026.1
+2026-02,TEL,Telemetry,avg_length_of_stay_hours,3.4059,monthly_executive_scorecard,on_time,2026-02-05T07:54:00,v2026.1
+2026-03,ACCESS,Patient Access,encounters,5688.5851,monthly_executive_scorecard,on_time,2026-03-05T07:44:00,v2026.1
+2026-03,ACCESS,Patient Access,net_revenue,310173.9241,monthly_executive_scorecard,on_time,2026-03-05T07:32:00,v2026.1
+2026-03,ACCESS,Patient Access,total_expense,269860.5304,monthly_executive_scorecard,on_time,2026-03-05T07:40:00,v2026.1
+2026-03,ACCESS,Patient Access,operating_margin_pct,0.1951,monthly_executive_scorecard,on_time,2026-03-05T07:16:00,v2026.1
+2026-03,ACCESS,Patient Access,productive_hours_per_encounter,0.3378,monthly_executive_scorecard,on_time,2026-03-05T07:51:00,v2026.1
+2026-03,CASE,Case Management,encounters,2074.1015,monthly_executive_scorecard,on_time,2026-03-05T07:43:00,v2026.1
+2026-03,CASE,Case Management,net_revenue,212400.5825,monthly_executive_scorecard,on_time,2026-03-05T07:37:00,v2026.1
+2026-03,CASE,Case Management,total_expense,220786.5668,monthly_executive_scorecard,on_time,2026-03-05T07:21:00,v2026.1
+2026-03,CASE,Case Management,operating_margin_pct,-0.0631,monthly_executive_scorecard,on_time,2026-03-05T07:37:00,v2025.4
+2026-03,CASE,Case Management,productive_hours_per_encounter,1.2738,monthly_executive_scorecard,on_time,2026-03-05T07:38:00,v2026.1
+2026-03,ED,Emergency Department,encounters,5239.5273,monthly_executive_scorecard,on_time,2026-03-05T07:19:00,v2026.1
+2026-03,ED,Emergency Department,net_revenue,2604514.1886,monthly_executive_scorecard,on_time,2026-03-05T07:41:00,v2026.1
+2026-03,ED,Emergency Department,total_expense,920130.6949,monthly_executive_scorecard,on_time,2026-03-05T07:38:00,v2025.4
+2026-03,ED,Emergency Department,operating_margin_pct,0.665,monthly_executive_scorecard,on_time,2026-03-05T07:28:00,v2026.1
+2026-03,ED,Emergency Department,productive_hours_per_encounter,1.1615,monthly_executive_scorecard,on_time,2026-03-05T07:16:00,v2026.1
+2026-03,ED,Emergency Department,average_wait_minutes,35.0469,monthly_executive_scorecard,on_time,2026-03-05T07:48:00,v2025.4
+2026-03,EVS,Environmental Services,encounters,3612.2693,monthly_executive_scorecard,on_time,2026-03-05T07:36:00,v2026.1
+2026-03,EVS,Environmental Services,net_revenue,0.0,monthly_executive_scorecard,on_time,2026-03-05T07:19:00,v2026.1
+2026-03,EVS,Environmental Services,total_expense,124211.7355,monthly_executive_scorecard,on_time,2026-03-05T07:25:00,v2026.1
+2026-03,EVS,Environmental Services,productive_hours_per_encounter,0.3985,monthly_executive_scorecard,late,2026-03-05T07:39:00,v2026.1
+2026-03,ICU,Intensive Care,encounters,710.2724,monthly_executive_scorecard,on_time,2026-03-05T07:12:00,v2026.1
+2026-03,ICU,Intensive Care,net_revenue,2864604.0916,monthly_executive_scorecard,on_time,2026-03-05T07:41:00,v2026.1
+2026-03,ICU,Intensive Care,total_expense,1135249.1924,monthly_executive_scorecard,late,2026-03-05T07:49:00,v2026.1
+2026-03,ICU,Intensive Care,operating_margin_pct,0.6669,monthly_executive_scorecard,on_time,2026-03-05T07:49:00,v2026.1
+2026-03,ICU,Intensive Care,productive_hours_per_encounter,10.9958,monthly_executive_scorecard,on_time,2026-03-05T07:26:00,v2026.1
+2026-03,ICU,Intensive Care,avg_length_of_stay_hours,5.8679,monthly_executive_scorecard,late,2026-03-05T07:25:00,v2026.1
+2026-03,IMG,Imaging,encounters,3561.8798,monthly_executive_scorecard,late,2026-03-05T07:15:00,v2026.1
+2026-03,IMG,Imaging,net_revenue,2113124.6824,monthly_executive_scorecard,on_time,2026-03-05T07:17:00,v2025.4
+2026-03,IMG,Imaging,total_expense,461903.1317,monthly_executive_scorecard,on_time,2026-03-05T07:27:00,v2026.1
+2026-03,IMG,Imaging,operating_margin_pct,0.7835,monthly_executive_scorecard,on_time,2026-03-05T07:56:00,v2026.1
+2026-03,IMG,Imaging,productive_hours_per_encounter,0.7029,monthly_executive_scorecard,on_time,2026-03-05T07:55:00,v2026.1
+2026-03,LAB,Laboratory,encounters,13616.7404,monthly_executive_scorecard,on_time,2026-03-05T07:54:00,v2026.1
+2026-03,LAB,Laboratory,net_revenue,1055016.4881,monthly_executive_scorecard,on_time,2026-03-05T07:24:00,v2026.1
+2026-03,LAB,Laboratory,total_expense,567453.9259,monthly_executive_scorecard,on_time,2026-03-05T07:52:00,v2026.1
+2026-03,LAB,Laboratory,operating_margin_pct,0.4573,monthly_executive_scorecard,on_time,2026-03-05T07:20:00,v2026.1
+2026-03,LAB,Laboratory,productive_hours_per_encounter,0.1406,monthly_executive_scorecard,on_time,2026-03-05T07:58:00,v2026.1
+2026-03,MS,Medical Surgical,encounters,2941.8552,monthly_executive_scorecard,on_time,2026-03-05T07:45:00,v2026.1
+2026-03,MS,Medical Surgical,net_revenue,4311904.2273,monthly_executive_scorecard,on_time,2026-03-05T07:48:00,v2026.1
+2026-03,MS,Medical Surgical,total_expense,1485761.755,monthly_executive_scorecard,on_time,2026-03-05T07:27:00,v2026.1
+2026-03,MS,Medical Surgical,operating_margin_pct,0.6566,monthly_executive_scorecard,on_time,2026-03-05T07:15:00,v2026.1
+2026-03,MS,Medical Surgical,productive_hours_per_encounter,4.7512,monthly_executive_scorecard,on_time,2026-03-05T07:11:00,v2026.1
+2026-03,MS,Medical Surgical,avg_length_of_stay_hours,4.3217,monthly_executive_scorecard,on_time,2026-03-05T07:38:00,v2026.1
+2026-03,PHARM,Pharmacy,encounters,8251.523,monthly_executive_scorecard,on_time,2026-03-05T07:12:00,v2026.1
+2026-03,PHARM,Pharmacy,net_revenue,1070269.3494,monthly_executive_scorecard,partial,2026-03-05T07:33:00,v2026.1
+2026-03,PHARM,Pharmacy,total_expense,450890.3084,monthly_executive_scorecard,on_time,2026-03-05T07:45:00,v2026.1
+2026-03,PHARM,Pharmacy,operating_margin_pct,0.5737,monthly_executive_scorecard,on_time,2026-03-05T07:57:00,v2026.1
+2026-03,PHARM,Pharmacy,productive_hours_per_encounter,0.2195,monthly_executive_scorecard,on_time,2026-03-05T07:27:00,v2026.1
+2026-03,RESP,Respiratory Therapy,encounters,2279.7586,monthly_executive_scorecard,on_time,2026-03-05T07:48:00,v2026.1
+2026-03,RESP,Respiratory Therapy,net_revenue,746093.0235,monthly_executive_scorecard,on_time,2026-03-05T07:29:00,v2026.1
+2026-03,RESP,Respiratory Therapy,total_expense,286189.1535,monthly_executive_scorecard,on_time,2026-03-05T07:56:00,v2026.1
+2026-03,RESP,Respiratory Therapy,operating_margin_pct,0.6054,monthly_executive_scorecard,late,2026-03-05T07:24:00,v2026.1
+2026-03,RESP,Respiratory Therapy,productive_hours_per_encounter,0.94,monthly_executive_scorecard,on_time,2026-03-05T07:37:00,v2026.1
+2026-03,SURG,Surgery,encounters,1270.1436,monthly_executive_scorecard,on_time,2026-03-05T07:22:00,v2026.1
+2026-03,SURG,Surgery,net_revenue,8138580.8995,monthly_executive_scorecard,on_time,2026-03-05T07:27:00,v2026.1
+2026-03,SURG,Surgery,total_expense,1190568.0346,monthly_executive_scorecard,on_time,2026-03-05T07:43:00,v2025.4
+2026-03,SURG,Surgery,operating_margin_pct,0.8484,monthly_executive_scorecard,on_time,2026-03-05T07:54:00,v2026.1
+2026-03,SURG,Surgery,productive_hours_per_encounter,2.6264,monthly_executive_scorecard,on_time,2026-03-05T07:34:00,v2026.1
+2026-03,TEL,Telemetry,encounters,1811.8175,monthly_executive_scorecard,on_time,2026-03-05T07:45:00,v2026.1
+2026-03,TEL,Telemetry,net_revenue,3799289.9227,monthly_executive_scorecard,on_time,2026-03-05T07:43:00,v2026.1
+2026-03,TEL,Telemetry,total_expense,1171832.412,monthly_executive_scorecard,on_time,2026-03-05T07:51:00,v2025.4
+2026-03,TEL,Telemetry,operating_margin_pct,0.6917,monthly_executive_scorecard,late,2026-03-05T07:34:00,v2026.1
+2026-03,TEL,Telemetry,productive_hours_per_encounter,5.5623,monthly_executive_scorecard,on_time,2026-03-05T07:27:00,v2026.1
+2026-03,TEL,Telemetry,avg_length_of_stay_hours,3.55,monthly_executive_scorecard,on_time,2026-03-05T07:19:00,v2026.1
+2026-04,ACCESS,Patient Access,encounters,5143.5539,monthly_executive_scorecard,on_time,2026-04-05T07:37:00,v2026.1
+2026-04,ACCESS,Patient Access,net_revenue,290813.8059,monthly_executive_scorecard,partial,2026-04-05T07:40:00,v2026.1
+2026-04,ACCESS,Patient Access,total_expense,220734.0166,monthly_executive_scorecard,on_time,2026-04-05T07:57:00,v2026.1
+2026-04,ACCESS,Patient Access,operating_margin_pct,0.2627,monthly_executive_scorecard,on_time,2026-04-05T07:11:00,v2026.1
+2026-04,ACCESS,Patient Access,productive_hours_per_encounter,0.3485,monthly_executive_scorecard,on_time,2026-04-05T07:49:00,v2026.1
+2026-04,CASE,Case Management,encounters,1929.7126,monthly_executive_scorecard,on_time,2026-04-05T07:13:00,v2026.1
+2026-04,CASE,Case Management,net_revenue,187310.1645,monthly_executive_scorecard,on_time,2026-04-05T07:16:00,v2026.1
+2026-04,CASE,Case Management,total_expense,205675.551,monthly_executive_scorecard,partial,2026-04-05T07:24:00,v2026.1
+2026-04,CASE,Case Management,operating_margin_pct,-0.0915,monthly_executive_scorecard,on_time,2026-04-05T07:29:00,v2026.1
+2026-04,CASE,Case Management,productive_hours_per_encounter,1.3263,monthly_executive_scorecard,on_time,2026-04-05T07:24:00,v2026.1
+2026-04,ED,Emergency Department,encounters,4702.4802,monthly_executive_scorecard,on_time,2026-04-05T07:27:00,v2026.1
+2026-04,ED,Emergency Department,net_revenue,2261913.5829,monthly_executive_scorecard,on_time,2026-04-05T07:50:00,v2026.1
+2026-04,ED,Emergency Department,total_expense,760368.5627,monthly_executive_scorecard,late,2026-04-05T07:49:00,v2025.4
+2026-04,ED,Emergency Department,operating_margin_pct,0.647,monthly_executive_scorecard,late,2026-04-05T07:52:00,v2026.1
+2026-04,ED,Emergency Department,productive_hours_per_encounter,1.1681,monthly_executive_scorecard,on_time,2026-04-05T07:43:00,v2025.4
+2026-04,ED,Emergency Department,average_wait_minutes,37.7026,monthly_executive_scorecard,on_time,2026-04-05T07:17:00,v2026.1
+2026-04,EVS,Environmental Services,encounters,3310.5752,monthly_executive_scorecard,on_time,2026-04-05T07:57:00,v2026.1
+2026-04,EVS,Environmental Services,net_revenue,0.0,monthly_executive_scorecard,on_time,2026-04-05T07:54:00,v2026.1
+2026-04,EVS,Environmental Services,total_expense,134228.1215,monthly_executive_scorecard,on_time,2026-04-05T07:49:00,v2026.1
+2026-04,EVS,Environmental Services,productive_hours_per_encounter,0.4233,monthly_executive_scorecard,late,2026-04-05T07:22:00,v2026.1
+2026-04,ICU,Intensive Care,encounters,655.3718,monthly_executive_scorecard,on_time,2026-04-05T07:51:00,v2026.1
+2026-04,ICU,Intensive Care,net_revenue,2741291.4391,monthly_executive_scorecard,late,2026-04-05T07:14:00,v2026.1
+2026-04,ICU,Intensive Care,total_expense,978701.5904,monthly_executive_scorecard,on_time,2026-04-05T07:31:00,v2026.1
+2026-04,ICU,Intensive Care,operating_margin_pct,0.6406,monthly_executive_scorecard,on_time,2026-04-05T07:53:00,v2026.1
+2026-04,ICU,Intensive Care,productive_hours_per_encounter,11.0269,monthly_executive_scorecard,on_time,2026-04-05T07:29:00,v2026.1
+2026-04,ICU,Intensive Care,avg_length_of_stay_hours,6.0595,monthly_executive_scorecard,on_time,2026-04-05T07:35:00,v2026.1
+2026-04,IMG,Imaging,encounters,3233.512,monthly_executive_scorecard,on_time,2026-04-05T07:56:00,v2026.1
+2026-04,IMG,Imaging,net_revenue,1912198.3784,monthly_executive_scorecard,on_time,2026-04-05T07:52:00,v2026.1
+2026-04,IMG,Imaging,total_expense,438390.4631,monthly_executive_scorecard,on_time,2026-04-05T07:14:00,v2026.1
+2026-04,IMG,Imaging,operating_margin_pct,0.7974,monthly_executive_scorecard,on_time,2026-04-05T07:32:00,v2026.1
+2026-04,IMG,Imaging,productive_hours_per_encounter,0.6841,monthly_executive_scorecard,on_time,2026-04-05T07:36:00,v2026.1
+2026-04,LAB,Laboratory,encounters,11996.6349,monthly_executive_scorecard,on_time,2026-04-05T07:31:00,v2026.1
+2026-04,LAB,Laboratory,net_revenue,958280.4421,monthly_executive_scorecard,on_time,2026-04-05T07:53:00,v2026.1
+2026-04,LAB,Laboratory,total_expense,496349.213,monthly_executive_scorecard,on_time,2026-04-05T07:27:00,v2026.1
+2026-04,LAB,Laboratory,operating_margin_pct,0.4685,monthly_executive_scorecard,late,2026-04-05T07:11:00,v2026.1
+2026-04,LAB,Laboratory,productive_hours_per_encounter,0.1466,monthly_executive_scorecard,late,2026-04-05T07:58:00,v2026.1
+2026-04,MS,Medical Surgical,encounters,2626.616,monthly_executive_scorecard,on_time,2026-04-05T07:32:00,v2026.1
+2026-04,MS,Medical Surgical,net_revenue,3924296.1094,monthly_executive_scorecard,late,2026-04-05T07:47:00,v2026.1
+2026-04,MS,Medical Surgical,total_expense,1306904.0852,monthly_executive_scorecard,on_time,2026-04-05T07:45:00,v2026.1
+2026-04,MS,Medical Surgical,operating_margin_pct,0.6476,monthly_executive_scorecard,on_time,2026-04-05T07:29:00,v2026.1
+2026-04,MS,Medical Surgical,productive_hours_per_encounter,4.7723,monthly_executive_scorecard,on_time,2026-04-05T07:19:00,v2026.1
+2026-04,MS,Medical Surgical,avg_length_of_stay_hours,4.3369,monthly_executive_scorecard,partial,2026-04-05T07:55:00,v2026.1
+2026-04,PHARM,Pharmacy,encounters,7607.3233,monthly_executive_scorecard,late,2026-04-05T07:40:00,v2026.1
+2026-04,PHARM,Pharmacy,net_revenue,973286.7898,monthly_executive_scorecard,on_time,2026-04-05T07:13:00,v2026.1
+2026-04,PHARM,Pharmacy,total_expense,380865.382,monthly_executive_scorecard,on_time,2026-04-05T07:37:00,v2025.4
+2026-04,PHARM,Pharmacy,operating_margin_pct,0.6174,monthly_executive_scorecard,on_time,2026-04-05T07:17:00,v2026.1
+2026-04,PHARM,Pharmacy,productive_hours_per_encounter,0.2194,monthly_executive_scorecard,late,2026-04-05T07:46:00,v2026.1
+2026-04,RESP,Respiratory Therapy,encounters,2141.1532,monthly_executive_scorecard,late,2026-04-05T07:25:00,v2026.1
+2026-04,RESP,Respiratory Therapy,net_revenue,679345.854,monthly_executive_scorecard,on_time,2026-04-05T07:37:00,v2026.1
+2026-04,RESP,Respiratory Therapy,total_expense,252638.9061,monthly_executive_scorecard,on_time,2026-04-05T07:35:00,v2026.1
+2026-04,RESP,Respiratory Therapy,operating_margin_pct,0.625,monthly_executive_scorecard,on_time,2026-04-05T07:20:00,v2025.4
+2026-04,RESP,Respiratory Therapy,productive_hours_per_encounter,0.9318,monthly_executive_scorecard,on_time,2026-04-05T07:44:00,v2026.1
+2026-04,SURG,Surgery,encounters,1152.313,monthly_executive_scorecard,partial,2026-04-05T07:27:00,v2026.1
+2026-04,SURG,Surgery,net_revenue,7172274.6105,monthly_executive_scorecard,on_time,2026-04-05T07:14:00,v2026.1
+2026-04,SURG,Surgery,total_expense,1149870.659,monthly_executive_scorecard,on_time,2026-04-05T07:51:00,v2026.1
+2026-04,SURG,Surgery,operating_margin_pct,0.8677,monthly_executive_scorecard,on_time,2026-04-05T07:37:00,v2026.1
+2026-04,SURG,Surgery,productive_hours_per_encounter,2.6321,monthly_executive_scorecard,on_time,2026-04-05T07:16:00,v2026.1
+2026-04,TEL,Telemetry,encounters,1645.0904,monthly_executive_scorecard,on_time,2026-04-05T07:27:00,v2026.1
+2026-04,TEL,Telemetry,net_revenue,3409020.6586,monthly_executive_scorecard,on_time,2026-04-05T07:52:00,v2026.1
+2026-04,TEL,Telemetry,total_expense,1005992.2445,monthly_executive_scorecard,on_time,2026-04-05T07:30:00,v2026.1
+2026-04,TEL,Telemetry,operating_margin_pct,0.6966,monthly_executive_scorecard,on_time,2026-04-05T07:58:00,v2026.1
+2026-04,TEL,Telemetry,productive_hours_per_encounter,5.3148,monthly_executive_scorecard,on_time,2026-04-05T07:56:00,v2026.1
+2026-04,TEL,Telemetry,avg_length_of_stay_hours,3.5859,monthly_executive_scorecard,on_time,2026-04-05T07:33:00,v2026.1

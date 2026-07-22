@@ -1,0 +1,15 @@
+{
+  "source_rows": 4144,
+  "sqlite_database": "analysis/outputs/hospital_reporting_assurance.sqlite",
+  "reconciliation_records_checked": 252,
+  "overall_exception_rate_pct": 0.17857142857142858,
+  "refresh_exceptions": 44,
+  "automation_candidate_requests": 78,
+  "top_decision_department": "Emergency Department",
+  "top_decision_estimated_exposure": 1075761.8405338,
+  "evidence_images": [
+    "docs/images/source_to_report_exception_rates.png",
+    "docs/images/operational_volume_variance_heatmap.png",
+    "docs/images/executive_decision_queue.png"
+  ]
+}

@@ -1,0 +1,133 @@
+month,department_id,department_name,metric_name,source_system,exception_type,absolute_difference,relative_difference_pct,estimated_exposure
+2026-03,ED,Emergency Department,encounters,BI_REPORTING,source_to_report_variance,323.52729999999974,0.06581108624898287,323527.29999999976
+2026-04,SURG,Surgery,net_revenue,BI_REPORTING,source_to_report_variance,286653.77949999925,0.03843096012080085,286653.77949999925
+2026-01,ED,Emergency Department,encounters,BI_REPORTING,source_to_report_variance,263.3176000000003,0.05307752469260236,263317.6000000003
+2026-04,ED,Emergency Department,encounters,BI_REPORTING,source_to_report_variance,241.48019999999997,0.054131405514458636,241480.19999999995
+2026-03,ICU,Intensive Care,net_revenue,BI_REPORTING,source_to_report_variance,166842.2083999999,0.055037164405650166,166842.2083999999
+2026-01,ED,Emergency Department,net_revenue,BI_REPORTING,source_to_report_variance,122759.52249999996,0.047128265263232945,122759.52249999996
+2026-04,ED,Emergency Department,net_revenue,BI_REPORTING,source_to_report_variance,118083.62710000016,0.04961502753190209,118083.62710000016
+2026-04,ICU,Intensive Care,net_revenue,BI_REPORTING,source_to_report_variance,116796.56089999992,0.04086527808101077,116796.56089999992
+2026-01,ICU,Intensive Care,net_revenue,BI_REPORTING,source_to_report_variance,113833.99589999998,0.036492345137748586,113833.99589999998
+2026-03,SURG,Surgery,total_expense,BI_REPORTING,source_to_report_variance,85731.13540000003,0.06717166117094633,85731.13540000003
+2026-01,ICU,Intensive Care,total_expense,BI_REPORTING,source_to_report_variance,63419.73329999996,0.055145073804278966,63419.73329999996
+2026-04,SURG,Surgery,total_expense,BI_REPORTING,source_to_report_variance,58324.528999999864,0.05343294927901934,58324.528999999864
+2026-04,ICU,Intensive Care,total_expense,BI_REPORTING,source_to_report_variance,52817.619599999976,0.051203718833311866,52817.619599999976
+2026-03,ICU,Intensive Care,total_expense,BI_REPORTING,source_to_report_variance,50143.33240000019,0.046210544287356624,50143.33240000019
+2026-02,ICU,Intensive Care,total_expense,BI_REPORTING,source_to_report_variance,39603.70900000003,0.03891071079713155,39603.70900000003
+2026-02,ACCESS,Patient Access,net_revenue,BI_REPORTING,source_to_report_variance,21543.733200000017,0.0695932228334497,21543.733200000017
+2026-03,ACCESS,Patient Access,net_revenue,BI_REPORTING,source_to_report_variance,15713.325899999996,0.048217062496308145,15713.325899999996
+2026-03,ACCESS,Patient Access,total_expense,BI_REPORTING,source_to_report_variance,10986.590399999986,0.042439924234938385,10986.590399999986
+2026-04,ED,Emergency Department,average_wait_minutes,BI_REPORTING,source_to_report_variance,3.202599999999997,0.09282898550724629,3202.5999999999967
+2026-03,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,13.0,0.011893870082342177,2275.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,13.0,0.013039117352056168,2275.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,13.0,0.012218045112781954,2275.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,13.0,0.012757605495583905,2275.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,13.0,0.008441558441558441,2275.0
+2026-02,ED,Emergency Department,average_wait_minutes,BI_REPORTING,source_to_report_variance,2.0658571428571477,0.05842828282828297,2065.8571428571477
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,11.0,0.011111111111111112,1925.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,11.0,0.011122345803842264,1925.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,11.0,0.007885304659498209,1925.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,11.0,0.006197183098591549,1925.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,10.0,0.007836990595611285,1750.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,10.0,0.010030090270812437,1750.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,10.0,0.00792393026941363,1750.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,10.0,0.007980845969672785,1750.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,10.0,0.005672149744753261,1750.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,10.0,0.008045052292839904,1750.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,10.0,0.0059136605558840925,1750.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,10.0,0.007674597083653108,1750.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,10.0,0.005955926146515783,1750.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,9.0,0.005886200130804447,1575.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,9.0,0.006578947368421052,1575.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,9.0,0.006885998469778117,1575.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,8.0,0.008771929824561403,1400.0
+2026-01,ED,Emergency Department,average_wait_minutes,BI_REPORTING,source_to_report_variance,1.2333677419354814,0.0362445729453028,1233.3677419354813
+2026-01,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,7.0,0.003997715591090805,1225.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,7.0,0.005447470817120622,1225.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,7.0,0.005520504731861199,1225.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,7.0,0.004244996967859308,1225.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,7.0,0.0045632333767926985,1225.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,7.0,0.005967604433077579,1225.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,7.0,0.005972696245733789,1225.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,7.0,0.0044472681067344345,1225.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,7.0,0.007415254237288136,1225.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,6.0,0.0057859209257473485,1050.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,6.0,0.003821656050955414,1050.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,6.0,0.005050505050505051,1050.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,6.0,0.004705882352941176,1050.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,6.0,0.006557377049180328,1050.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,5.0,0.0028636884306987398,875.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,5.0,0.0030902348578491965,875.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,5.0,0.003714710252600297,875.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,5.0,0.003566333808844508,875.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,5.0,0.005,875.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,5.0,0.0030211480362537764,875.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,5.0,0.003687315634218289,875.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,4.0,0.0028308563340410475,700.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,4.0,0.0033812341504649195,700.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,4.0,0.002894356005788712,700.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,4.0,0.004162330905306972,700.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,3.0,0.0025466893039049238,525.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,3.0,0.002127659574468085,525.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,2.0,0.0019011406844106464,350.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,2.0,0.0011634671320535194,350.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,2.0,0.001224739742804654,350.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,2.0,0.0015479876160990713,350.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,2.0,0.0017421602787456446,350.0
+2026-04,MS,Medical Surgical,avg_length_of_stay_hours,BI_REPORTING,source_to_report_variance,0.2545666666666664,0.06235812852127044,254.56666666666638
+2026-04,ICU,Intensive Care,avg_length_of_stay_hours,BI_REPORTING,source_to_report_variance,0.25283333333333324,0.043541905855338674,252.83333333333326
+2026-02,TEL,Telemetry,productive_hours_per_encounter,BI_REPORTING,source_to_report_variance,0.1931093078758952,0.03556727756659846,193.10930787589518
+2026-04,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,1.0,0.0006180469715698393,175.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,1.0,0.0007552870090634441,175.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,1.0,0.0006082725060827251,175.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,1.0,0.0008210180623973727,175.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,1.0,0.0005868544600938967,175.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,1.0,0.0006821282401091405,175.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,1.0,0.000725689404934688,175.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,1.0,0.0006788866259334691,175.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,1.0,0.0006738544474393531,175.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,1.0,0.0006738544474393531,175.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,1.0,0.0005558643690939411,175.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,1.0,0.0008873114463176575,175.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,1.0,0.0007880220646178094,175.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,1.0,0.0007547169811320754,175.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,1.0,0.0005858230814294083,175.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,1.0,0.0006934812760055479,175.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,1.0,0.0007380073800738007,175.0
+2026-02,TEL,Telemetry,avg_length_of_stay_hours,BI_REPORTING,source_to_report_variance,0.16517142857142852,0.04625262526252624,165.17142857142852
+2026-02,SURG,Surgery,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.04925498313300969,0.0576996083381159,49.25498313300969
+2026-02,ED,Emergency Department,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.04596764060160308,0.0686834949322858,45.96764060160308
+2026-01,RESP,Respiratory Therapy,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.04024624735849258,0.06469898652261115,40.24624735849258
+2026-01,IMG,Imaging,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.03545334249573484,0.04569593317944589,35.453342495734844
+2026-02,MS,Medical Surgical,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.03189550451455536,0.049457717751752346,31.895504514555363
+2026-03,LAB,Laboratory,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.026789271304854756,0.05533952701047208,26.789271304854758
+2026-03,ICU,Intensive Care,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.024849886824648726,0.03870396767278808,24.849886824648728
+2026-04,ED,Emergency Department,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.024160354007305762,0.03599788614308224,24.160354007305763
+2026-02,ICU,Intensive Care,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.022379049094066183,0.035191558105115046,22.379049094066183
+2026-01,ICU,Intensive Care,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.02167821966769179,0.03433782952376686,21.67821966769179
+2026-03,ED,Emergency Department,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.021638054398380957,0.03363278562916374,21.63805439838096
+2026-02,RESP,Respiratory Therapy,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.021238275577032506,0.03343355775868552,21.238275577032507
+2026-04,IMG,Imaging,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.020271175513166595,0.026084704201458996,20.271175513166597
+2026-02,ACCESS,Patient Access,productive_hours_per_encounter,BI_REPORTING,source_to_report_variance,0.015409531866892257,0.04337164446843295,15.409531866892257
+2026-03,ACCESS,Patient Access,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.010533420761321577,0.05122426462742991,10.533420761321576
+2026-04,ACCESS,Patient Access,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.010111753422182013,0.04003255717231784,10.111753422182012
+2026-02,ACCESS,Patient Access,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.007301812598997343,0.03202574845981092,7.301812598997342
+2026-04,LAB,Laboratory,productive_hours_per_encounter,BI_REPORTING,source_to_report_variance,0.005823446893787582,0.04136659667603834,5.823446893787581
+2026-02,CASE,Case Management,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.003368580777532146,0.03762456584276733,3.368580777532146
+2026-04,CASE,Case Management,operating_margin_pct,BI_REPORTING,source_to_report_variance,0.002854552448840725,0.03220190689649684,2.8545524488407246
+2026-04,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,0.0,0.0,0.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,0.0,0.0,0.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,0.0,0.0,0.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,ERP_GL,refresh_or_validation_exception,0.0,0.0,0.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,SCHEDULING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-03,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,0.0,0.0,0.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,EHR_ADT,refresh_or_validation_exception,0.0,0.0,0.0
+2026-02,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,BI_REPORTING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-01,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,0.0,0.0,0.0
+2026-04,ALL,All reporting consumers,source_refresh_reliability,TIMEKEEPING,refresh_or_validation_exception,0.0,0.0,0.0

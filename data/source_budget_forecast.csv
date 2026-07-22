@@ -1,0 +1,193 @@
+forecast_month,department_id,department_name,metric_name,budget_value,forecast_value,planning_cycle,definition_version
+2026-01,ACCESS,Patient Access,encounters,5575.95,5695.04,FY2026_Q2_refresh,v2026.1
+2026-01,ACCESS,Patient Access,net_revenue,334387.96,320850.24,FY2026_Q2_refresh,v2026.1
+2026-01,ACCESS,Patient Access,total_expense,253399.23,255326.19,FY2026_Q2_refresh,v2026.1
+2026-01,ACCESS,Patient Access,productive_hours,1919.78,1972.0,FY2026_Q2_refresh,v2026.1
+2026-01,CASE,Case Management,encounters,2041.48,2064.32,FY2026_Q2_refresh,v2026.1
+2026-01,CASE,Case Management,net_revenue,206523.86,216482.2,FY2026_Q2_refresh,v2026.1
+2026-01,CASE,Case Management,total_expense,230032.65,231085.2,FY2026_Q2_refresh,v2026.1
+2026-01,CASE,Case Management,productive_hours,2641.61,2772.84,FY2026_Q2_refresh,v2026.1
+2026-01,ED,Emergency Department,encounters,4551.61,5215.01,FY2026_Q2_refresh,v2026.1
+2026-01,ED,Emergency Department,net_revenue,2515627.23,2662528.43,FY2026_Q2_refresh,v2026.1
+2026-01,ED,Emergency Department,total_expense,885782.37,922824.42,FY2026_Q2_refresh,v2026.1
+2026-01,ED,Emergency Department,productive_hours,5676.34,5723.2,FY2026_Q2_refresh,v2026.1
+2026-01,EVS,Environmental Services,encounters,3656.53,3819.5,FY2026_Q2_refresh,v2026.1
+2026-01,EVS,Environmental Services,net_revenue,0.0,0.0,FY2026_Q2_refresh,v2026.1
+2026-01,EVS,Environmental Services,total_expense,140378.12,134557.67,FY2026_Q2_refresh,v2026.1
+2026-01,EVS,Environmental Services,productive_hours,1543.99,1579.04,FY2026_Q2_refresh,v2026.1
+2026-01,ICU,Intensive Care,encounters,722.54,723.59,FY2026_Q2_refresh,v2026.1
+2026-01,ICU,Intensive Care,net_revenue,2855492.55,3219515.92,FY2026_Q2_refresh,v2026.1
+2026-01,ICU,Intensive Care,total_expense,1125085.15,1115384.7,FY2026_Q2_refresh,v2026.1
+2026-01,ICU,Intensive Care,productive_hours,8544.68,8010.09,FY2026_Q2_refresh,v2026.1
+2026-01,IMG,Imaging,encounters,3549.16,3606.89,FY2026_Q2_refresh,v2026.1
+2026-01,IMG,Imaging,net_revenue,2127589.72,2110394.15,FY2026_Q2_refresh,v2026.1
+2026-01,IMG,Imaging,total_expense,469783.97,449711.51,FY2026_Q2_refresh,v2026.1
+2026-01,IMG,Imaging,productive_hours,2358.39,2608.08,FY2026_Q2_refresh,v2026.1
+2026-01,LAB,Laboratory,encounters,14495.27,13191.09,FY2026_Q2_refresh,v2026.1
+2026-01,LAB,Laboratory,net_revenue,1104902.87,1104151.14,FY2026_Q2_refresh,v2026.1
+2026-01,LAB,Laboratory,total_expense,582974.56,591189.78,FY2026_Q2_refresh,v2026.1
+2026-01,LAB,Laboratory,productive_hours,2025.19,1879.35,FY2026_Q2_refresh,v2026.1
+2026-01,MS,Medical Surgical,encounters,2923.3,2897.8,FY2026_Q2_refresh,v2026.1
+2026-01,MS,Medical Surgical,net_revenue,4198816.43,4167177.21,FY2026_Q2_refresh,v2026.1
+2026-01,MS,Medical Surgical,total_expense,1436847.45,1436006.13,FY2026_Q2_refresh,v2026.1
+2026-01,MS,Medical Surgical,productive_hours,13714.52,13226.51,FY2026_Q2_refresh,v2026.1
+2026-01,PHARM,Pharmacy,encounters,8262.4,8576.54,FY2026_Q2_refresh,v2026.1
+2026-01,PHARM,Pharmacy,net_revenue,1113031.94,1091730.2,FY2026_Q2_refresh,v2026.1
+2026-01,PHARM,Pharmacy,total_expense,450091.67,459556.37,FY2026_Q2_refresh,v2026.1
+2026-01,PHARM,Pharmacy,productive_hours,1852.04,1881.16,FY2026_Q2_refresh,v2026.1
+2026-01,RESP,Respiratory Therapy,encounters,2188.37,2391.66,FY2026_Q2_refresh,v2026.1
+2026-01,RESP,Respiratory Therapy,net_revenue,709317.75,716175.3,FY2026_Q2_refresh,v2026.1
+2026-01,RESP,Respiratory Therapy,total_expense,276779.0,291792.78,FY2026_Q2_refresh,v2026.1
+2026-01,RESP,Respiratory Therapy,productive_hours,2251.52,2124.54,FY2026_Q2_refresh,v2026.1
+2026-01,SURG,Surgery,encounters,1336.48,1409.66,FY2026_Q2_refresh,v2026.1
+2026-01,SURG,Surgery,net_revenue,8463694.07,8840933.45,FY2026_Q2_refresh,v2026.1
+2026-01,SURG,Surgery,total_expense,1191817.36,1142996.33,FY2026_Q2_refresh,v2026.1
+2026-01,SURG,Surgery,productive_hours,3165.84,3203.22,FY2026_Q2_refresh,v2026.1
+2026-01,TEL,Telemetry,encounters,1693.31,1743.36,FY2026_Q2_refresh,v2026.1
+2026-01,TEL,Telemetry,net_revenue,3674955.45,3790416.39,FY2026_Q2_refresh,v2026.1
+2026-01,TEL,Telemetry,total_expense,1191604.3,1168325.1,FY2026_Q2_refresh,v2026.1
+2026-01,TEL,Telemetry,productive_hours,9599.7,10112.87,FY2026_Q2_refresh,v2026.1
+2026-02,ACCESS,Patient Access,encounters,5231.65,5349.26,FY2026_Q2_refresh,v2026.1
+2026-02,ACCESS,Patient Access,net_revenue,329893.33,300698.85,FY2026_Q2_refresh,v2026.1
+2026-02,ACCESS,Patient Access,total_expense,231308.74,239137.78,FY2026_Q2_refresh,v2026.1
+2026-02,ACCESS,Patient Access,productive_hours,1910.73,1847.15,FY2026_Q2_refresh,v2026.1
+2026-02,CASE,Case Management,encounters,2000.58,1941.77,FY2026_Q2_refresh,v2026.1
+2026-02,CASE,Case Management,net_revenue,187090.85,197071.18,FY2026_Q2_refresh,v2026.1
+2026-02,CASE,Case Management,total_expense,203361.97,208620.73,FY2026_Q2_refresh,v2026.1
+2026-02,CASE,Case Management,productive_hours,2480.6,2627.65,FY2026_Q2_refresh,v2026.1
+2026-02,ED,Emergency Department,encounters,4319.15,4429.86,FY2026_Q2_refresh,v2026.1
+2026-02,ED,Emergency Department,net_revenue,2416018.0,2370595.67,FY2026_Q2_refresh,v2026.1
+2026-02,ED,Emergency Department,total_expense,792475.29,790573.09,FY2026_Q2_refresh,v2026.1
+2026-02,ED,Emergency Department,productive_hours,5087.58,4966.78,FY2026_Q2_refresh,v2026.1
+2026-02,EVS,Environmental Services,encounters,3581.69,3474.12,FY2026_Q2_refresh,v2026.1
+2026-02,EVS,Environmental Services,net_revenue,0.0,0.0,FY2026_Q2_refresh,v2026.1
+2026-02,EVS,Environmental Services,total_expense,128527.87,122879.64,FY2026_Q2_refresh,v2026.1
+2026-02,EVS,Environmental Services,productive_hours,1572.99,1460.27,FY2026_Q2_refresh,v2026.1
+2026-02,ICU,Intensive Care,encounters,638.56,649.51,FY2026_Q2_refresh,v2026.1
+2026-02,ICU,Intensive Care,net_revenue,2828306.49,2828222.93,FY2026_Q2_refresh,v2026.1
+2026-02,ICU,Intensive Care,total_expense,1051632.46,1018868.71,FY2026_Q2_refresh,v2026.1
+2026-02,ICU,Intensive Care,productive_hours,6671.36,6782.63,FY2026_Q2_refresh,v2026.1
+2026-02,IMG,Imaging,encounters,3387.44,3328.52,FY2026_Q2_refresh,v2026.1
+2026-02,IMG,Imaging,net_revenue,2047749.57,2047704.16,FY2026_Q2_refresh,v2026.1
+2026-02,IMG,Imaging,total_expense,441240.04,463531.06,FY2026_Q2_refresh,v2026.1
+2026-02,IMG,Imaging,productive_hours,2354.42,2291.58,FY2026_Q2_refresh,v2026.1
+2026-02,LAB,Laboratory,encounters,12019.75,12564.45,FY2026_Q2_refresh,v2026.1
+2026-02,LAB,Laboratory,net_revenue,937031.05,963015.53,FY2026_Q2_refresh,v2026.1
+2026-02,LAB,Laboratory,total_expense,458233.66,471440.44,FY2026_Q2_refresh,v2026.1
+2026-02,LAB,Laboratory,productive_hours,1717.68,1700.3,FY2026_Q2_refresh,v2026.1
+2026-02,MS,Medical Surgical,encounters,2413.35,2628.75,FY2026_Q2_refresh,v2026.1
+2026-02,MS,Medical Surgical,net_revenue,3647379.97,3937677.07,FY2026_Q2_refresh,v2026.1
+2026-02,MS,Medical Surgical,total_expense,1269310.18,1350295.63,FY2026_Q2_refresh,v2026.1
+2026-02,MS,Medical Surgical,productive_hours,11917.0,12303.88,FY2026_Q2_refresh,v2026.1
+2026-02,PHARM,Pharmacy,encounters,6813.46,7533.31,FY2026_Q2_refresh,v2026.1
+2026-02,PHARM,Pharmacy,net_revenue,952325.13,936364.34,FY2026_Q2_refresh,v2026.1
+2026-02,PHARM,Pharmacy,total_expense,360801.62,371872.98,FY2026_Q2_refresh,v2026.1
+2026-02,PHARM,Pharmacy,productive_hours,1570.97,1618.99,FY2026_Q2_refresh,v2026.1
+2026-02,RESP,Respiratory Therapy,encounters,2164.14,2255.32,FY2026_Q2_refresh,v2026.1
+2026-02,RESP,Respiratory Therapy,net_revenue,689004.01,760456.77,FY2026_Q2_refresh,v2026.1
+2026-02,RESP,Respiratory Therapy,total_expense,261144.46,256051.4,FY2026_Q2_refresh,v2026.1
+2026-02,RESP,Respiratory Therapy,productive_hours,1977.44,2100.99,FY2026_Q2_refresh,v2026.1
+2026-02,SURG,Surgery,encounters,1152.79,1168.98,FY2026_Q2_refresh,v2026.1
+2026-02,SURG,Surgery,net_revenue,7692113.83,7363312.18,FY2026_Q2_refresh,v2026.1
+2026-02,SURG,Surgery,total_expense,1140776.41,1069065.27,FY2026_Q2_refresh,v2026.1
+2026-02,SURG,Surgery,productive_hours,3081.5,3065.18,FY2026_Q2_refresh,v2026.1
+2026-02,TEL,Telemetry,encounters,1753.0,1538.53,FY2026_Q2_refresh,v2026.1
+2026-02,TEL,Telemetry,net_revenue,3377931.01,3320905.67,FY2026_Q2_refresh,v2026.1
+2026-02,TEL,Telemetry,total_expense,1049681.08,1107873.86,FY2026_Q2_refresh,v2026.1
+2026-02,TEL,Telemetry,productive_hours,9282.79,8770.19,FY2026_Q2_refresh,v2026.1
+2026-03,ACCESS,Patient Access,encounters,5544.6,5601.03,FY2026_Q2_refresh,v2026.1
+2026-03,ACCESS,Patient Access,net_revenue,315439.75,335234.61,FY2026_Q2_refresh,v2026.1
+2026-03,ACCESS,Patient Access,total_expense,274362.83,262916.26,FY2026_Q2_refresh,v2026.1
+2026-03,ACCESS,Patient Access,productive_hours,2010.49,1988.31,FY2026_Q2_refresh,v2026.1
+2026-03,CASE,Case Management,encounters,1934.18,2048.42,FY2026_Q2_refresh,v2026.1
+2026-03,CASE,Case Management,net_revenue,198652.12,201941.52,FY2026_Q2_refresh,v2026.1
+2026-03,CASE,Case Management,total_expense,208068.02,231147.35,FY2026_Q2_refresh,v2026.1
+2026-03,CASE,Case Management,productive_hours,2549.52,2728.54,FY2026_Q2_refresh,v2026.1
+2026-03,ED,Emergency Department,encounters,4691.12,4998.96,FY2026_Q2_refresh,v2026.1
+2026-03,ED,Emergency Department,net_revenue,2503513.22,2675144.81,FY2026_Q2_refresh,v2026.1
+2026-03,ED,Emergency Department,total_expense,915840.96,914316.44,FY2026_Q2_refresh,v2026.1
+2026-03,ED,Emergency Department,productive_hours,5939.08,5789.34,FY2026_Q2_refresh,v2026.1
+2026-03,EVS,Environmental Services,encounters,3692.11,3481.76,FY2026_Q2_refresh,v2026.1
+2026-03,EVS,Environmental Services,net_revenue,0.0,0.0,FY2026_Q2_refresh,v2026.1
+2026-03,EVS,Environmental Services,total_expense,108730.21,125400.48,FY2026_Q2_refresh,v2026.1
+2026-03,EVS,Environmental Services,productive_hours,1483.06,1511.79,FY2026_Q2_refresh,v2026.1
+2026-03,ICU,Intensive Care,encounters,720.57,707.62,FY2026_Q2_refresh,v2026.1
+2026-03,ICU,Intensive Care,net_revenue,2885221.57,2999629.16,FY2026_Q2_refresh,v2026.1
+2026-03,ICU,Intensive Care,total_expense,1021591.86,1147397.29,FY2026_Q2_refresh,v2026.1
+2026-03,ICU,Intensive Care,productive_hours,8002.99,8174.36,FY2026_Q2_refresh,v2026.1
+2026-03,IMG,Imaging,encounters,3371.06,3496.0,FY2026_Q2_refresh,v2026.1
+2026-03,IMG,Imaging,net_revenue,1981351.46,2179905.65,FY2026_Q2_refresh,v2026.1
+2026-03,IMG,Imaging,total_expense,484719.65,485323.71,FY2026_Q2_refresh,v2026.1
+2026-03,IMG,Imaging,productive_hours,2437.36,2597.5,FY2026_Q2_refresh,v2026.1
+2026-03,LAB,Laboratory,encounters,14212.08,13988.87,FY2026_Q2_refresh,v2026.1
+2026-03,LAB,Laboratory,net_revenue,1039026.49,1068678.33,FY2026_Q2_refresh,v2026.1
+2026-03,LAB,Laboratory,total_expense,541720.56,556411.43,FY2026_Q2_refresh,v2026.1
+2026-03,LAB,Laboratory,productive_hours,1892.57,1894.89,FY2026_Q2_refresh,v2026.1
+2026-03,MS,Medical Surgical,encounters,2823.25,2837.12,FY2026_Q2_refresh,v2026.1
+2026-03,MS,Medical Surgical,net_revenue,4295300.47,4368932.24,FY2026_Q2_refresh,v2026.1
+2026-03,MS,Medical Surgical,total_expense,1482604.17,1523651.56,FY2026_Q2_refresh,v2026.1
+2026-03,MS,Medical Surgical,productive_hours,13143.65,13140.17,FY2026_Q2_refresh,v2026.1
+2026-03,PHARM,Pharmacy,encounters,8258.57,8132.27,FY2026_Q2_refresh,v2026.1
+2026-03,PHARM,Pharmacy,net_revenue,1017317.15,1057739.51,FY2026_Q2_refresh,v2026.1
+2026-03,PHARM,Pharmacy,total_expense,461613.15,452599.01,FY2026_Q2_refresh,v2026.1
+2026-03,PHARM,Pharmacy,productive_hours,1911.24,1824.99,FY2026_Q2_refresh,v2026.1
+2026-03,RESP,Respiratory Therapy,encounters,2161.04,2236.6,FY2026_Q2_refresh,v2026.1
+2026-03,RESP,Respiratory Therapy,net_revenue,724850.62,724491.21,FY2026_Q2_refresh,v2026.1
+2026-03,RESP,Respiratory Therapy,total_expense,286323.62,291881.76,FY2026_Q2_refresh,v2026.1
+2026-03,RESP,Respiratory Therapy,productive_hours,2145.13,2225.9,FY2026_Q2_refresh,v2026.1
+2026-03,SURG,Surgery,encounters,1238.28,1253.98,FY2026_Q2_refresh,v2026.1
+2026-03,SURG,Surgery,net_revenue,7653333.3,8320465.9,FY2026_Q2_refresh,v2026.1
+2026-03,SURG,Surgery,total_expense,1263769.39,1308633.69,FY2026_Q2_refresh,v2026.1
+2026-03,SURG,Surgery,productive_hours,3423.58,3153.9,FY2026_Q2_refresh,v2026.1
+2026-03,TEL,Telemetry,encounters,1809.69,1841.09,FY2026_Q2_refresh,v2026.1
+2026-03,TEL,Telemetry,net_revenue,3690685.31,3620212.66,FY2026_Q2_refresh,v2026.1
+2026-03,TEL,Telemetry,total_expense,1146712.98,1199786.74,FY2026_Q2_refresh,v2026.1
+2026-03,TEL,Telemetry,productive_hours,9969.72,9771.43,FY2026_Q2_refresh,v2026.1
+2026-04,ACCESS,Patient Access,encounters,5264.07,5005.15,FY2026_Q2_refresh,v2026.1
+2026-04,ACCESS,Patient Access,net_revenue,273246.11,282548.3,FY2026_Q2_refresh,v2026.1
+2026-04,ACCESS,Patient Access,total_expense,214908.37,222321.21,FY2026_Q2_refresh,v2026.1
+2026-04,ACCESS,Patient Access,productive_hours,1760.83,1754.11,FY2026_Q2_refresh,v2026.1
+2026-04,CASE,Case Management,encounters,1892.76,1938.95,FY2026_Q2_refresh,v2026.1
+2026-04,CASE,Case Management,net_revenue,186714.74,191059.78,FY2026_Q2_refresh,v2026.1
+2026-04,CASE,Case Management,total_expense,200431.48,208562.75,FY2026_Q2_refresh,v2026.1
+2026-04,CASE,Case Management,productive_hours,2803.9,2513.37,FY2026_Q2_refresh,v2026.1
+2026-04,ED,Emergency Department,encounters,4506.85,4575.0,FY2026_Q2_refresh,v2026.1
+2026-04,ED,Emergency Department,net_revenue,2466771.95,2260272.65,FY2026_Q2_refresh,v2026.1
+2026-04,ED,Emergency Department,total_expense,785173.37,795571.48,FY2026_Q2_refresh,v2026.1
+2026-04,ED,Emergency Department,productive_hours,5107.06,4750.37,FY2026_Q2_refresh,v2026.1
+2026-04,EVS,Environmental Services,encounters,3504.2,3275.56,FY2026_Q2_refresh,v2026.1
+2026-04,EVS,Environmental Services,net_revenue,0.0,0.0,FY2026_Q2_refresh,v2026.1
+2026-04,EVS,Environmental Services,total_expense,127968.33,126185.28,FY2026_Q2_refresh,v2026.1
+2026-04,EVS,Environmental Services,productive_hours,1374.73,1349.12,FY2026_Q2_refresh,v2026.1
+2026-04,ICU,Intensive Care,encounters,633.43,621.56,FY2026_Q2_refresh,v2026.1
+2026-04,ICU,Intensive Care,net_revenue,2894590.18,2641489.52,FY2026_Q2_refresh,v2026.1
+2026-04,ICU,Intensive Care,total_expense,1010537.93,967040.98,FY2026_Q2_refresh,v2026.1
+2026-04,ICU,Intensive Care,productive_hours,7502.28,7280.56,FY2026_Q2_refresh,v2026.1
+2026-04,IMG,Imaging,encounters,3389.07,3091.75,FY2026_Q2_refresh,v2026.1
+2026-04,IMG,Imaging,net_revenue,1827878.82,1982636.88,FY2026_Q2_refresh,v2026.1
+2026-04,IMG,Imaging,total_expense,403709.74,431156.83,FY2026_Q2_refresh,v2026.1
+2026-04,IMG,Imaging,productive_hours,2275.26,2200.94,FY2026_Q2_refresh,v2026.1
+2026-04,LAB,Laboratory,encounters,11774.26,11728.72,FY2026_Q2_refresh,v2026.1
+2026-04,LAB,Laboratory,net_revenue,956533.96,980396.47,FY2026_Q2_refresh,v2026.1
+2026-04,LAB,Laboratory,total_expense,511906.02,484879.55,FY2026_Q2_refresh,v2026.1
+2026-04,LAB,Laboratory,productive_hours,1646.73,1584.9,FY2026_Q2_refresh,v2026.1
+2026-04,MS,Medical Surgical,encounters,2608.3,2620.09,FY2026_Q2_refresh,v2026.1
+2026-04,MS,Medical Surgical,net_revenue,3574507.04,3858007.48,FY2026_Q2_refresh,v2026.1
+2026-04,MS,Medical Surgical,total_expense,1331213.04,1316986.55,FY2026_Q2_refresh,v2026.1
+2026-04,MS,Medical Surgical,productive_hours,11874.69,12134.88,FY2026_Q2_refresh,v2026.1
+2026-04,PHARM,Pharmacy,encounters,7341.6,7194.25,FY2026_Q2_refresh,v2026.1
+2026-04,PHARM,Pharmacy,net_revenue,980777.33,1007232.52,FY2026_Q2_refresh,v2026.1
+2026-04,PHARM,Pharmacy,total_expense,369262.46,372042.92,FY2026_Q2_refresh,v2026.1
+2026-04,PHARM,Pharmacy,productive_hours,1681.2,1576.8,FY2026_Q2_refresh,v2026.1
+2026-04,RESP,Respiratory Therapy,encounters,2145.11,2153.36,FY2026_Q2_refresh,v2026.1
+2026-04,RESP,Respiratory Therapy,net_revenue,668973.56,682570.19,FY2026_Q2_refresh,v2026.1
+2026-04,RESP,Respiratory Therapy,total_expense,230067.31,262857.79,FY2026_Q2_refresh,v2026.1
+2026-04,RESP,Respiratory Therapy,productive_hours,2006.0,2062.13,FY2026_Q2_refresh,v2026.1
+2026-04,SURG,Surgery,encounters,1097.97,1160.72,FY2026_Q2_refresh,v2026.1
+2026-04,SURG,Surgery,net_revenue,7295927.31,7397950.94,FY2026_Q2_refresh,v2026.1
+2026-04,SURG,Surgery,total_expense,997696.36,1108735.27,FY2026_Q2_refresh,v2026.1
+2026-04,SURG,Surgery,productive_hours,2685.49,3079.86,FY2026_Q2_refresh,v2026.1
+2026-04,TEL,Telemetry,encounters,1623.93,1569.55,FY2026_Q2_refresh,v2026.1
+2026-04,TEL,Telemetry,net_revenue,3601874.42,3371440.79,FY2026_Q2_refresh,v2026.1
+2026-04,TEL,Telemetry,total_expense,991094.24,953000.27,FY2026_Q2_refresh,v2026.1
+2026-04,TEL,Telemetry,productive_hours,8341.9,9052.3,FY2026_Q2_refresh,v2026.1

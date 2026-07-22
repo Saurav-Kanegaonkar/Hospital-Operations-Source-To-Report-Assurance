@@ -1,0 +1,7 @@
+table_name,rows,grain
+source_operational_daily,1440,one row per department per service date
+source_finance_daily,1440,one row per department per service date
+source_reported_kpis,252,"one row per department, month, and reported metric"
+source_refresh_log,600,one row per source system per extract date
+source_stakeholder_requests,220,one row per analytics intake request
+source_budget_forecast,192,"one row per department, month, and planning metric"
